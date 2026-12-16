@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DwmBug/DwmBug.vcxproj" Id="637294fa-1636-4733-a1b1-9c55c38b3f38" />
+</Solution>
